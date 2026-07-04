@@ -1,0 +1,35 @@
+# ── Build artifacts ──────────────────────────────
+target/
+dist/
+
+# ── Dependencies ────────────────────────────────
+node_modules/
+
+# ── Lock files (npm, keep pnpm) ─────────────────
+package-lock.json
+
+# ── WASM build output ───────────────────────────
+*.wasm
+
+# ── OS junk ─────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── IDE / Editor ────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Rust ────────────────────────────────────────
+**/*.rs.bk
+
+# ── Environment ─────────────────────────────────
+.env
+.env.local
+
+# ── Agent ───────────────────────────────────────
+.agents/
+task.md

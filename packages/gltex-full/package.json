@@ -1,0 +1,30 @@
+{
+  "name": "@gwenland/gltex-full",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Batteries-included GLTeX for websites: WASM loader + decoder + HTML/SVG renderers behind a one-call API.",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "node ../../scripts/build-package.mjs"
+  },
+  "dependencies": {
+    "@gwenland/gltex": "workspace:^",
+    "@gwenland/gltex-render-html": "workspace:^",
+    "@gwenland/gltex-render-svg": "workspace:^"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.1",
+    "typescript": "^5.0.0"
+  }
+}

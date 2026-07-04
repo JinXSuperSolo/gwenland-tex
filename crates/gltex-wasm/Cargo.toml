@@ -1,0 +1,22 @@
+[package]
+name = "gltex-wasm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+test = false
+doctest = false
+
+[dependencies]
+gltex-core = { path = "../gltex-core" }
+
+[features]
+default = []
+matrix = ["gltex-core/matrix"]
+align = ["gltex-core/align"]
+cases = ["gltex-core/cases"]
+symbols = ["gltex-core/symbols"]
+macros = ["gltex-core/macros"]
+ams-lite = ["gltex-core/ams-lite"]
+latex-compat = ["gltex-core/latex-compat"]

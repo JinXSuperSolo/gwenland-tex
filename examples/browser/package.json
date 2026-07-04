@@ -1,0 +1,20 @@
+{
+  "name": "gltex-demo",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@gwenland/gltex": "workspace:^",
+    "@gwenland/gltex-render-html": "workspace:^",
+    "@gwenland/gltex-render-svg": "workspace:^"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.2",
+    "vite": "^4.4.5"
+  }
+}

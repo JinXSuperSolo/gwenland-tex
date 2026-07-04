@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GLTeX Demo</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <div class="container">
+      <div class="panel">
+        <div class="header">
+          Editor
+          <div style="display: flex; gap: 8px; align-items: center;">
+            <select id="wasm-preset" class="stats" style="background: var(--bg); color: var(--fg); border: 1px solid var(--border); padding: 2px 4px; border-radius: 4px; font-size: 11px; cursor: pointer; outline: none;">
+              <option value="gltex-core.wasm">Core (12.4 KB)</option>
+              <option value="gltex-matrix.wasm">Matrix Addon (15.6 KB)</option>
+              <option value="gltex-ams-lite.wasm" selected>AMS Lite Preset (16.6 KB)</option>
+            </select>
+            <span id="time" class="stats"></span>
+          </div>
+        </div>
+        <textarea id="editor"># GLTeX Demo
+
+GLTeX is a tiny browser-native TeX-like renderer.
+
+Inline math example: $E = mc^2$.
+
+## Fraction
+
+$$
+\frac{x^2 + 1}{y}
+$$
+
+## Goals
+
+- tiny
+- local-first
+- browser-native
+- Rust/WASM core
+</textarea>
+      </div>
+      <div class="panel">
+        <div class="header">
+          Preview
+          <div style="display: flex; gap: 8px; align-items: center;">
+            <select id="math-mode" class="stats" style="background: var(--bg); color: var(--fg); border: 1px solid var(--border); padding: 2px 4px; border-radius: 4px; font-size: 11px; cursor: pointer; outline: none;">
+              <option value="html" selected>HTML Math</option>
+              <option value="svg">SVG Math</option>
+            </select>
+            <span id="wasm-size" class="stats"></span>
+          </div>
+        </div>
+        <div id="preview" class="content"></div>
+      </div>
+    </div>
+    <script type="module" src="/main.ts"></script>
+  </body>
+</html>

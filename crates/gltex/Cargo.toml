@@ -1,0 +1,20 @@
+[package]
+name = "gltex"
+version = "0.1.0"
+edition = "2021"
+description = "Tiny TeX-like parser for GLTeX"
+
+[dependencies]
+gltex-core = { path = "../gltex-core", default-features = false }
+
+[features]
+default = ["alloc"]
+std = ["gltex-core/std"]
+alloc = ["gltex-core/alloc"]
+matrix = ["gltex-core/matrix"]
+align = ["gltex-core/align"]
+cases = ["gltex-core/cases"]
+symbols = ["gltex-core/symbols"]
+macros = ["gltex-core/macros"]
+ams-lite = ["gltex-core/ams-lite"]
+latex-compat = ["gltex-core/latex-compat"]

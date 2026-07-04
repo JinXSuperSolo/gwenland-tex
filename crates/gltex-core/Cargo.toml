@@ -1,0 +1,19 @@
+[package]
+name = "gltex-core"
+version = "0.1.0"
+edition = "2021"
+description = "Tiny TeX-like parser and IR generator for GLTeX"
+
+[features]
+default = ["alloc"]
+std = ["alloc"]
+alloc = []
+
+# Addon features
+matrix = []
+align = []
+cases = []
+symbols = []
+macros = []
+ams-lite = ["matrix", "align", "cases", "symbols"]
+latex-compat = ["ams-lite", "macros"]
