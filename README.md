@@ -32,10 +32,10 @@ Built for [GwenLand](https://github.com/JinXSuperSolo/gwenland-ide).
 
 ```mermaid
 graph TD
-    Input[Input Text: "# Hello\n\n$\frac{a}{b}$"] --> Core[gltex-core: Rust no_std zero-copy parser]
-    Core -->|Binary IR opcodes| Bridge[gltex-wasm: FFI Bridge, custom bump allocator]
-    Bridge -->|WASM memory buffer| JS[gltex-js: TypeScript Decoder & Renderer]
-    JS --> Output[HTML + SVG Preview Output]
+    Input["Input Text: '# Hello\n\n$\frac{a}{b}$'"] --> Core["gltex-core: Rust no_std zero-copy parser"]
+    Core -->|Binary IR opcodes| Bridge["gltex-wasm: FFI Bridge, custom bump allocator"]
+    Bridge -->|WASM memory buffer| JS["gltex-js: TypeScript Decoder & Renderer"]
+    JS --> Output["HTML + SVG Preview Output"]
 ```
 
 ## Quick Start
